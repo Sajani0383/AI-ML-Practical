@@ -1,4 +1,6 @@
-# Practical coursework notebooks for data analysis, regression, and classification.
+# AI-ML-Practical
+
+Practical coursework notebooks for data analysis, regression, and classification.
 
 | Practice | Topic | Dataset used | Algorithms / methods |
 |---|---|---|---|
